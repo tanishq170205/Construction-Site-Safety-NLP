@@ -1,89 +1,89 @@
 # Construction Site Safety NLP
 
-### Turning historical accident reports into actionable safety insights
+### Turning Historical Accident Reports into Actionable Safety Insights
 
 **Author:** Tanishq Sharma
-**Programme:** B.Tech, Electronics and Communication Engineering, IIIT Kota
+**B.Tech:** Electronics and Communication Engineering, IIIT Kota
 **Case 5:** “Can past accident reports warn a site team before work starts?”
 
 ## Overview
 
-I selected Case 5 to explore whether lessons in historical accident reports can be made easier to find before a crew starts a task. This project turns report narratives into structured safety information and retrieves similar incidents for a pre-task briefing.
+I chose this case to make lessons in historical accident reports easier to find before a crew starts work. The project structures report narratives into safety fields and retrieves similar incidents for a pre-task briefing.
 
-A supervisor can describe planned work and review up to three historical OSHA reports, including each record ID, similarity score, original report excerpt, and any extracted control evidence. The prototype is local-first and is intended to support a supervisor’s review. It does not estimate the risk of a task or replace a site-specific safety assessment.
+A supervisor can describe planned work and review up to three historical OSHA reports, with record IDs, similarity scores and original excerpts. The system is a local-first decision-support prototype; it does not estimate task risk or replace a site-specific safety assessment.
 
 ## Key features
 
-- **Structured extraction:** Four fields are defined: cause, activity, equipment involved, and missing control. The taxonomy keeps an `unclear` value when a report does not support a confident label.
-- **Evidence checks:** Extracted fields are checked against source text. Controls are distinguished as explicitly documented, inferred, or unclear; a cause prediction alone cannot establish a missing control.
-- **Hybrid search:** BGE-small dense embeddings and TF-IDF rankings are combined using Reciprocal Rank Fusion (RRF).
-- **Traceable results:** The warning response includes OSHA record IDs, raw similarity scores, verbatim report excerpts, and record-linked evidence.
-- **Local application:** FastAPI serves the demonstration locally. The configured LLM path uses Ollama; no external LLM API is used.
-- **Baselines and evaluation:** Keyword rules and TF-IDF with Logistic Regression are implemented alongside the LLM extraction pipeline.
+- **Accident information extraction:** Cause, activity, equipment involved and missing control, using a fixed taxonomy with an `unclear` option.
+- **Evidence checks:** Extracted fields are checked against report text. Controls are marked explicit, inferred or unclear; a predicted cause alone does not establish a missing control.
+- **Semantic and hybrid search:** BGE-small dense embeddings, TF-IDF, and Reciprocal Rank Fusion (RRF).
+- **Traceable results:** Record IDs, raw similarity scores, verbatim report excerpts and record-linked evidence.
+- **Local application:** FastAPI provides the local demonstration. Ollama is the configured local LLM runtime.
+- **Baselines:** Keyword/rule extraction and TF-IDF with Logistic Regression are implemented for comparison.
 
 ## Technology
 
-Python, Pandas, scikit-learn, Sentence Transformers, BGE-small, TF-IDF, Ollama, Qwen 2.5, FastAPI, and Pytest.
+Python, Pandas, scikit-learn, Sentence Transformers, BGE-small, TF-IDF, Ollama, Qwen 2.5 and FastAPI.
 
-BGE-small was tested on the actual corpus. Qwen 2.5 is configured in the project but was not run in the available environment because Ollama was unavailable.
+BGE-small was run on the actual corpus. Qwen 2.5 is configured, but it was not run because Ollama was unavailable in the execution environment.
 
 ## Dataset
 
-This project uses the specified [OSHA Accident and Injury Data (2015–2017)](https://www.kaggle.com/datasets/ruqaiyaship/osha-accident-and-injury-data-1517) dataset. The raw CSV is not included in the repository; its source, schema, retrieval date, and checksum are recorded in [the dataset manifest](data/metadata/dataset_manifest.json).
+The project uses the [OSHA Accident and Injury Data (2015–2017)](https://www.kaggle.com/datasets/ruqaiyaship/osha-accident-and-injury-data-1517). The raw file is not tracked in Git. Its source, retrieval date, schema and checksum are recorded in `data/metadata/dataset_manifest.json`.
 
-| Dataset measure | Value |
+| Metric | Value |
 |---|---:|
 | Original CSV rows | 4,847 |
 | Unique accident IDs after aggregation | 4,844 |
 | Repeated-ID groups assembled from narrative fragments | 2 groups / 5 rows |
 | Fatal records | 2,961 |
 | Nonfatal records | 1,883 |
-| Unique narratives in the retrieval index | 4,824 |
+| Unique narratives in retrieval index | 4,824 |
 
-The retrieval index removed 20 exact duplicate narratives. It did not remove accident records from the prepared dataset. The source encodes only `Fatal` and `Nonfatal`; hospitalisation cannot be identified within the nonfatal records. Fatal share is 61.1% of this selected set of reports, not the probability of a fatal outcome during a task. The data also has no exposure denominator such as worker-hours or number of tasks.
+The retrieval index removed 20 exact duplicate narratives; it did not remove accident records. This source only distinguishes `Fatal` from `Nonfatal` and does not identify hospitalisation among nonfatal cases. It also lacks an exposure denominator such as worker-hours or task counts. The 61.1% fatal share describes this selected file, not the chance of a fatal accident during planned work.
 
 ## How it works
 
-1. **Prepare the data:** Read the source’s explicit ID, narrative, injury-degree, and coded-context columns. Combine narrative fragments belonging to the same accident ID and retain the coded context.
-2. **Extract fields:** Apply the fixed cause, activity, equipment, and missing-control taxonomy. The local Qwen extraction uses constrained JSON, allowed-value validation, evidence checks, retries, and resumable checkpoints.
-3. **Compare methods:** Run the keyword and TF-IDF/Logistic Regression baselines against the same human-labelled records. Report field-wise metrics only when real human labels are complete.
-4. **Retrieve incidents:** Search with dense embeddings, TF-IDF, or their hybrid RRF ranking. Suppress duplicate and near-duplicate results and preserve the source record IDs and quotations.
-5. **Prepare a briefing:** Return up to three records with their evidence. Keep confidence low until people judge retrieval results and calibrate a threshold.
+1. **Prepare records:** Use the source’s explicit ID, narrative, injury-degree and coded-context columns. Combine narrative fragments with the same accident ID.
+2. **Extract fields:** Apply the fixed cause, activity, equipment and missing-control taxonomy. The configured local Qwen path uses constrained JSON, allowed-value validation, source-evidence checks, retries and resumable checkpoints.
+3. **Compare methods:** Evaluate keyword, TF-IDF/Logistic Regression and available LLM predictions on the same human-labelled records, with field-wise metrics.
+4. **Retrieve incidents:** Search using dense embeddings, TF-IDF or hybrid RRF. Suppress duplicate and near-duplicate matches and preserve record IDs and source quotations.
+5. **Support a briefing:** Return up to three incidents and their evidence. The warning stays low confidence until people judge the results and calibrate a threshold.
 
 ## Example
 
 **Planned activity:** “Shuttering for a bridge pier at 8 m height with a crane working nearby.”
 
-The following results came from the actual local hybrid index. The displayed score is raw dense cosine similarity; hybrid rank is determined by RRF.
+These are the actual top-three results from the local hybrid index. The scores are raw dense cosine similarities; hybrid order is determined by RRF.
 
-| Rank | OSHA record ID | Similarity | Original report excerpt |
-|---:|---:|---:|---|
-| 1 | 220886956 | 0.694 | “The employee was working from a bridge/catwalk mounted on the crane and was using a personal fall arrest system (harness and lanyard) and a lifeline.” |
-| 2 | 220910152 | 0.676 | “The employee was getting down from a catwalk and while climbing over the railing, he was crushed and killed by the crane bridge.” |
-| 3 | 220925655 | 0.643 | “on January 23, 2017, an employee was picking up traffic control devices on a bridge.” |
+| OSHA record ID | Similarity |
+|---:|---:|
+| 220886956 | 0.694 |
+| 220910152 | 0.676 |
+| 220925655 | 0.643 |
 
-These results have not been rated by a human. The third match is only weakly topical. The warning remains exploratory, and this example asserts no missing control unsupported by the reports.
+Each result includes a verbatim source excerpt in the application. The third result is only weakly topical. The matches have not been human-rated, so no missing control is asserted from this example and the warning remains exploratory.
 
 ## Current evaluation status
 
-The real dataset and hybrid retrieval index were inspected and run. Across the 20-query set, the mean dense/TF-IDF score correlation was 0.319, mean top-three overlap was 0.45 records, and mean Jaccard overlap was 0.10. These figures describe agreement between ranking methods; they are not relevance or accuracy scores.
+The 150-record annotation sheet and an independent 50-record overlap sheet are prepared but blank. The panel’s assigned IDs were not available, so the sample uses a reproducible seed of 42; it is not represented as the panel-assigned sample. The 60 hybrid retrieval results also await human judgments. Relevance values should be entered as **0** (unrelated), **1** (partially relevant) or **2** (strongly relevant).
 
-The 150-record annotation sheet and independent 50-record overlap sheet are prepared but blank. The panel’s assigned IDs were not supplied, so the sample uses a documented seed-42 assumption; it is not represented as a panel-assigned sample. The 60 hybrid retrieval results also await human judgments. Ollama and `qwen2.5:7b-instruct` were unavailable, so no Qwen extraction was run. Therefore, extraction accuracy, macro F1, Cohen’s kappa, human retrieval metrics, and activity–cause outcome analysis are pending. The automated tests use synthetic fixtures only and do not substitute for those results.
+On the 20-query set, the mean dense/TF-IDF score correlation was 0.319, the mean top-three overlap was 0.45 records, and the mean Jaccard overlap was 0.10. These values compare ranking methods; they are not relevance or accuracy metrics.
 
-See [RESULTS_SUMMARY.md](RESULTS_SUMMARY.md) for execution details and [SUBMISSION_CHECKLIST.md](SUBMISSION_CHECKLIST.md) for remaining work.
+Ollama and `qwen2.5:7b-instruct` were unavailable, so no Qwen extraction was run. Extraction accuracy, macro F1, Cohen’s kappa, human retrieval metrics and activity–cause fatality analysis therefore remain unreported. The automated tests use synthetic fixtures only; they do not substitute for real model results or human labels.
 
 ## Installation and run
 
-Use Python 3.10–3.12. Configure Kaggle access on your own machine; do not put credentials in this repository. Install Ollama separately and pull the configured local model:
+Use Python 3.10–3.12. Configure Kaggle access outside this repository. Install Ollama separately and pull the configured model:
 
-```powershell
+```bash
 ollama pull qwen2.5:7b-instruct
 ollama serve
 ```
 
-From the repository root, install dependencies, download and prepare the dataset, then run the pipeline and local API:
+From the repository root, install dependencies, download and prepare the data, run the pipeline, and start the local API:
 
-```powershell
+```bash
 python -m pip install -r requirements.txt
 python scripts/download_data.py
 python -m src.cli prepare
@@ -91,33 +91,21 @@ python -m src.cli run-all
 uvicorn src.app:app --host 127.0.0.1 --port 8000
 ```
 
-Complete `labels/annotator1.csv` and have an independent annotator complete `labels/annotator2.csv` before expecting extraction evaluation or Cohen’s kappa. After people rate the retrieval results in `labels/query_judgements.csv`, run:
+Complete `labels/annotator1.csv` and have an independent person complete `labels/annotator2.csv` before expecting extraction metrics or Cohen’s kappa. After human reviewers rate the results in `labels/query_judgements.csv`, run:
 
-```powershell
+```bash
 python -m src.cli eval-queries
 python -m src.cli calibrate-threshold
 ```
 
-Open `http://127.0.0.1:8000/` for the demo. The API provides `GET /health` and `POST /warn`; the latter accepts JSON such as `{"query":"Shuttering for a bridge pier at 8 m height with a crane working nearby."}`.
+Open `http://127.0.0.1:8000/` to use the demo. The API provides `GET /health` and `POST /warn`. Intended LLM inference and retrieval stay local; accident narratives are not sent to an external LLM API.
 
-## Tests
+## Tests and limitations
 
-Run the automated tests with:
+Run tests with `python -m pytest -q tests`. The current suite has 9 passing tests using synthetic fixtures. They check software plumbing, not model quality or human agreement.
 
-```powershell
-python -m pytest -q tests
-```
+Accident reports cannot establish which activity is inherently riskier without exposure data. Reporting practices, narrative detail, label uncertainty and rare categories also limit interpretation. Historical matches are evidence for review, not proof that a hazard or control applies at a new site.
 
-The current suite has 9 passing tests. They use synthetic fixtures to check the software plumbing and do not establish model quality or human agreement. The code walkthrough is in [CODE_WALKTHROUGH.md](CODE_WALKTHROUGH.md); the detailed labelling definitions are in [LABELLING_GUIDE.md](LABELLING_GUIDE.md); and the design for English, Hindi, and Marathi is in [docs/design_multilingual.md](docs/design_multilingual.md).
+## Authorship
 
-## Limitations
-
-- Accident reports do not provide worker-hours or task counts, so they cannot establish which activity is inherently riskier.
-- The dataset’s `Nonfatal` label does not say whether a worker was hospitalised.
-- Narrative detail and reporting practices vary, and rare categories may have too little support for stable metrics.
-- Retrieved incidents are evidence for review, not proof that their hazards or controls apply to a current site.
-- Human annotation, Qwen extraction, and retrieval relevance evaluation remain to be completed.
-
-## Authorship and acknowledgement
-
-I am submitting this project as **Tanishq Sharma** and take responsibility for reviewing and explaining its methods and results. Claude was used during the original project scaffolding, and Codex later assisted with repository review, code refinement, documentation, and presentation preparation. Human annotation and relevance judgments remain blank until people complete them.
+I am submitting this project as **Tanishq Sharma** and take responsibility for reviewing and explaining its methods and results. Claude was used during the original project scaffolding; Codex later assisted with code review and refinement, documentation, and presentation preparation. Human annotations and retrieval judgments remain blank until people complete them.

@@ -43,17 +43,6 @@ def cmd_prepare(cfg, _args):
     for path in written:
         print("label sheet:", path)
     ids, second = data.split_ids(records, cfg)
-    note = (
-        "# Annotation sample note\n\n"
-        f"Source: {cfg['raw_csv']}\n\n"
-        f"This workspace has no panel-assigned record ID list. The 150-record sample is therefore a seeded sample (seed={cfg['seed']}); "
-        "it is not represented as the panel's assigned test set. The second sheet contains a seeded 50-record overlap for an independent annotator. "
-        "Both sheets are blank templates; no human labels or agreement values have been fabricated.\n\n"
-        "Give only annotator2.csv and the labelling guide to the second annotator. Keep annotator1.csv private until their labels are complete.\n"
-    )
-    note_path = P(cfg, "labels_dir", "SAMPLING_NOTE.md")
-    if not note_path.exists():
-        note_path.write_text(note, encoding="utf-8")
     print(f"Prepared {len(records)} accident-level records; annotator1={len(ids)} rows, annotator2={len(second)} rows.")
     print("No labels have been generated. Hand annotation is required before evaluation.")
 
