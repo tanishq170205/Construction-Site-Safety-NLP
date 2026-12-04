@@ -22,3 +22,5 @@ node_modules/
 
 # Export archive is provided separately when requested
 rodic-site-safety-final.zip
+
+/output/pptx/Case5_Presentation_Tanishq_Sharma.pptx
