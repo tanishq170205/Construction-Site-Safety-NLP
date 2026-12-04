@@ -1,0 +1,7 @@
+{
+  "queries": 20,
+  "mean_spearman_score_correlation": 0.3187004731324553,
+  "mean_top3_overlap_count": 0.45,
+  "mean_top3_jaccard": 0.09999999999999999,
+  "interpretation": "Ranking consistency only; neither similarity scores nor rank correlation measure relevance or accuracy."
+}

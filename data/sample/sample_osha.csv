@@ -1,0 +1,401 @@
+summary_nr,Abstract Text,Degree of Injury,Part of Body
+S0000,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. He was transported to a local hospital.,Fatality,Head
+S0001,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Fatality,Leg
+S0002,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 10 feet to the ground.,Fatality,Back
+S0003,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 12 feet to the ground. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0004,Employee #1 was working in a 5 foot deep trench without a protective system when the wall caved in and buried him. He was transported to a local hospital.,Fatality,Leg
+S0005,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Hospitalized injury,Back
+S0006,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Fatality,Head
+S0007,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted.,Fatality,Hand
+S0008,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 12 feet to the ground.,Hospitalized injury,Leg
+S0009,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 15 feet to the ground. He was transported to a local hospital.,Hospitalized injury,Arm
+S0010,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back.,Non Hospitalized injury,Multiple
+S0011,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted. Emergency services were called.,Fatality,Leg
+S0012,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 15 feet to the ground. Emergency services were called.,Hospitalized injury,Multiple
+S0013,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. Emergency services were called.,Fatality,Back
+S0014,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Fatality,Back
+S0015,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. Emergency services were called.",Non Hospitalized injury,Multiple
+S0016,Employee #1 was climbing an extension ladder to paint the exterior of a office building when the ladder slipped and he fell 15 feet to the ground. He was transported to a local hospital.,Hospitalized injury,Leg
+S0017,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 10 feet to the ground. He was transported to a local hospital.,Hospitalized injury,Head
+S0018,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted. He was transported to a local hospital.,Fatality,Back
+S0019,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes.,Fatality,Leg
+S0020,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. He was transported to a local hospital.,Non Hospitalized injury,Hand
+S0021,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Fatality,Multiple
+S0022,Employee #1 was installing insulation boards on a school roof when he lost his footing and fell approximately 25 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Non Hospitalized injury,Arm
+S0023,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. Emergency services were called.,Hospitalized injury,Hand
+S0024,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Hospitalized injury,Leg
+S0025,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Fatality,Head
+S0026,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Hospitalized injury,Hand
+S0027,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred.,Hospitalized injury,Back
+S0028,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Hospitalized injury,Hand
+S0029,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Hospitalized injury,Head
+S0030,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Hospitalized injury,Arm
+S0031,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Fatality,Back
+S0032,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. The employer had not provided task training.,Fatality,Leg
+S0033,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Hospitalized injury,Multiple
+S0034,Employee #1 was installing shingles on a two-story house roof when he lost his footing and fell approximately 20 feet to the ground. He was not wearing a harness. Emergency services were called.,Fatality,Multiple
+S0035,Employee #1 was operating a dump truck with raised bed near an overhead power line when the boom contacted the energized line. He was electrocuted. He was transported to a local hospital.,Hospitalized injury,Head
+S0036,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Hospitalized injury,Head
+S0037,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back.,Non Hospitalized injury,Back
+S0038,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Fatality,Leg
+S0039,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. The employer had not provided task training.,Hospitalized injury,Back
+S0040,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. He was transported to a local hospital.,Hospitalized injury,Leg
+S0041,Employee #1 was working in a 10 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Back
+S0042,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Hospitalized injury,Leg
+S0043,Employee #1 was installing shingles on a school roof when he lost his footing and fell approximately 20 feet to the ground. He was not wearing a harness. He was transported to a local hospital.,Fatality,Back
+S0044,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted. The employer had not provided task training.,Hospitalized injury,Leg
+S0045,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Fatality,Head
+S0046,Employee #1 was working in a 5 foot deep trench without a protective system when the wall caved in and buried him. The employer had not provided task training.,Fatality,Back
+S0047,Employee #1 was dismantling a scaffold at a warehouse when a plank gave way and he fell 15 feet to the ground.,Non Hospitalized injury,Arm
+S0048,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. He was transported to a local hospital.,Fatality,Arm
+S0049,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Hospitalized injury,Head
+S0050,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Fatality,Leg
+S0051,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted. The employer had not provided task training.,Fatality,Back
+S0052,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Hand
+S0053,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Fatality,Hand
+S0054,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades.,Fatality,Arm
+S0055,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Head
+S0056,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Head
+S0057,Employee #1 was dismantling a scaffold at a warehouse when a plank gave way and he fell 10 feet to the ground.,Fatality,Arm
+S0058,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Hospitalized injury,Leg
+S0059,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Non Hospitalized injury,Multiple
+S0060,Employee #1 was installing insulation boards on a two-story house roof when he lost his footing and fell approximately 8 feet to the ground. He was not wearing a harness. Emergency services were called.,Hospitalized injury,Head
+S0061,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes.,Fatality,Leg
+S0062,Employee #1 was dismantling a scaffold at a warehouse when a plank gave way and he fell 25 feet to the ground.,Fatality,Head
+S0063,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Hospitalized injury,Head
+S0064,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Hospitalized injury,Arm
+S0065,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. He was transported to a local hospital.,Fatality,Leg
+S0066,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Hospitalized injury,Arm
+S0067,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. The employer had not provided task training.,Non Hospitalized injury,Leg
+S0068,Employee #1 was installing shingles on a office building roof when he lost his footing and fell approximately 8 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Fatality,Back
+S0069,Employee #1 was dismantling a scaffold at a warehouse when a plank gave way and he fell 10 feet to the ground. The employer had not provided task training.,Fatality,Hand
+S0070,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Fatality,Head
+S0071,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab.,Hospitalized injury,Arm
+S0072,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted. He was transported to a local hospital.,Hospitalized injury,Back
+S0073,Employee #1 was installing insulation boards on a school roof when he lost his footing and fell approximately 12 feet to the ground. He was not wearing a harness.,Fatality,Multiple
+S0074,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 30 feet to the ground. The employer had not provided task training.,Fatality,Hand
+S0075,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Hospitalized injury,Arm
+S0076,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. He was transported to a local hospital.",Hospitalized injury,Hand
+S0077,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. He was transported to a local hospital.",Non Hospitalized injury,Multiple
+S0078,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Fatality,Hand
+S0079,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. He was transported to a local hospital.,Fatality,Back
+S0080,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 20 feet to the ground. The employer had not provided task training.,Non Hospitalized injury,Leg
+S0081,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Non Hospitalized injury,Arm
+S0082,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Hospitalized injury,Leg
+S0083,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. He was transported to a local hospital.,Fatality,Multiple
+S0084,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred.,Hospitalized injury,Leg
+S0085,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist.",Non Hospitalized injury,Leg
+S0086,Employee #1 was installing metal sheeting on a office building roof when he lost his footing and fell approximately 30 feet to the ground. He was not wearing a harness.,Fatality,Head
+S0087,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Fatality,Head
+S0088,Employee #1 was installing metal sheeting on a two-story house roof when he lost his footing and fell approximately 20 feet to the ground. He was not wearing a harness. Emergency services were called.,Hospitalized injury,Multiple
+S0089,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. Emergency services were called.",Hospitalized injury,Back
+S0090,Employee #1 was installing metal sheeting on a school roof when he lost his footing and fell approximately 15 feet to the ground. He was not wearing a harness. Emergency services were called.,Hospitalized injury,Back
+S0091,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Fatality,Leg
+S0092,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Hospitalized injury,Head
+S0093,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Arm
+S0094,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 10 feet to the ground. Emergency services were called.,Hospitalized injury,Arm
+S0095,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades.,Hospitalized injury,Hand
+S0096,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 15 feet to the ground. He was transported to a local hospital.,Non Hospitalized injury,Back
+S0097,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Non Hospitalized injury,Head
+S0098,Employee #1 was working in a 10 foot deep trench without a protective system when the wall caved in and buried him. He was transported to a local hospital.,Fatality,Hand
+S0099,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. He was transported to a local hospital.,Fatality,Head
+S0100,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Hospitalized injury,Arm
+S0101,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Non Hospitalized injury,Leg
+S0102,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him.,Fatality,Hand
+S0103,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. He was transported to a local hospital.,Fatality,Hand
+S0104,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 12 feet to the ground. He was transported to a local hospital.,Fatality,Hand
+S0105,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. He was transported to a local hospital.,Hospitalized injury,Head
+S0106,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab.,Hospitalized injury,Back
+S0107,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Hospitalized injury,Arm
+S0108,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Back
+S0109,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Fatality,Leg
+S0110,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted. He was transported to a local hospital.,Fatality,Hand
+S0111,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. Emergency services were called.,Non Hospitalized injury,Hand
+S0112,Employee #1 was operating a dump truck with raised bed near an overhead power line when the boom contacted the energized line. He was electrocuted. The employer had not provided task training.,Fatality,Arm
+S0113,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Fatality,Multiple
+S0114,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Hospitalized injury,Head
+S0115,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back.,Non Hospitalized injury,Head
+S0116,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. He was transported to a local hospital.,Hospitalized injury,Back
+S0117,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. He was transported to a local hospital.,Non Hospitalized injury,Hand
+S0118,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. He was transported to a local hospital.,Fatality,Arm
+S0119,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 30 feet to the ground.,Hospitalized injury,Back
+S0120,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. He was transported to a local hospital.,Hospitalized injury,Leg
+S0121,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Fatality,Arm
+S0122,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades.,Hospitalized injury,Arm
+S0123,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Fatality,Head
+S0124,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. He was transported to a local hospital.,Fatality,Back
+S0125,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Fatality,Back
+S0126,Employee #1 was working in a 6 foot deep trench without a protective system when the wall caved in and buried him. The employer had not provided task training.,Fatality,Head
+S0127,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Non Hospitalized injury,Multiple
+S0128,Employee #1 was working in a 6 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Back
+S0129,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 15 feet to the ground. Emergency services were called.,Hospitalized injury,Hand
+S0130,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him.,Hospitalized injury,Multiple
+S0131,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades.,Hospitalized injury,Arm
+S0132,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back.,Non Hospitalized injury,Leg
+S0133,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. Emergency services were called.,Non Hospitalized injury,Arm
+S0134,Employee #1 was dismantling a scaffold at a warehouse when a plank gave way and he fell 8 feet to the ground. He was transported to a local hospital.,Non Hospitalized injury,Arm
+S0135,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 25 feet to the ground. He was transported to a local hospital.,Non Hospitalized injury,Hand
+S0136,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted. Emergency services were called.,Fatality,Arm
+S0137,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. Emergency services were called.,Fatality,Leg
+S0138,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. The employer had not provided task training.,Fatality,Back
+S0139,Employee #1 was working in a 8 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Arm
+S0140,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted. He was transported to a local hospital.,Fatality,Multiple
+S0141,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Fatality,Head
+S0142,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. The employer had not provided task training.,Non Hospitalized injury,Arm
+S0143,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. Emergency services were called.,Hospitalized injury,Multiple
+S0144,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. Emergency services were called.",Non Hospitalized injury,Head
+S0145,Employee #1 was installing metal sheeting on a warehouse roof when he lost his footing and fell approximately 20 feet to the ground. He was not wearing a harness. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0146,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Hospitalized injury,Leg
+S0147,Employee #1 was working in a 6 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Hand
+S0148,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0149,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. Emergency services were called.,Fatality,Head
+S0150,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 15 feet to the ground. Emergency services were called.,Fatality,Head
+S0151,Employee #1 was installing insulation boards on a two-story house roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness.,Hospitalized injury,Back
+S0152,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. He was transported to a local hospital.,Hospitalized injury,Leg
+S0153,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. The employer had not provided task training.,Hospitalized injury,Head
+S0154,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted.,Fatality,Multiple
+S0155,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. Emergency services were called.,Fatality,Back
+S0156,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Fatality,Hand
+S0157,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Hospitalized injury,Arm
+S0158,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. He was transported to a local hospital.,Fatality,Head
+S0159,Employee #1 was working in a 5 foot deep trench without a protective system when the wall caved in and buried him. He was transported to a local hospital.,Fatality,Hand
+S0160,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 25 feet to the ground. The employer had not provided task training.,Fatality,Multiple
+S0161,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 8 feet to the ground. Emergency services were called.,Fatality,Head
+S0162,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 15 feet to the ground. He was transported to a local hospital.,Hospitalized injury,Hand
+S0163,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. He was transported to a local hospital.,Fatality,Arm
+S0164,Employee #1 was climbing an extension ladder to paint the exterior of a school when the ladder slipped and he fell 12 feet to the ground. The employer had not provided task training.,Hospitalized injury,Head
+S0165,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist.",Non Hospitalized injury,Multiple
+S0166,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him.,Fatality,Back
+S0167,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades.,Hospitalized injury,Back
+S0168,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Fatality,Back
+S0169,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Hospitalized injury,Hand
+S0170,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted.,Hospitalized injury,Hand
+S0171,Employee #1 was dismantling a scaffold at a warehouse when a plank gave way and he fell 12 feet to the ground. The employer had not provided task training.,Hospitalized injury,Multiple
+S0172,Employee #1 was working in a 5 foot deep trench without a protective system when the wall caved in and buried him. The employer had not provided task training.,Fatality,Multiple
+S0173,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Hospitalized injury,Back
+S0174,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. The employer had not provided task training.,Hospitalized injury,Multiple
+S0175,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Fatality,Arm
+S0176,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Fatality,Back
+S0177,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. He was transported to a local hospital.,Hospitalized injury,Head
+S0178,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Hospitalized injury,Leg
+S0179,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Hospitalized injury,Leg
+S0180,Employee #1 was installing insulation boards on a two-story house roof when he lost his footing and fell approximately 30 feet to the ground. He was not wearing a harness. Emergency services were called.,Hospitalized injury,Hand
+S0181,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Fatality,Hand
+S0182,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted. The employer had not provided task training.,Hospitalized injury,Leg
+S0183,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. The employer had not provided task training.,Non Hospitalized injury,Leg
+S0184,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Hospitalized injury,Back
+S0185,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. He was transported to a local hospital.,Hospitalized injury,Arm
+S0186,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him.,Fatality,Head
+S0187,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred.,Fatality,Head
+S0188,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. Emergency services were called.",Hospitalized injury,Leg
+S0189,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Hospitalized injury,Hand
+S0190,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him.,Fatality,Arm
+S0191,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Hospitalized injury,Leg
+S0192,Employee #1 was working in a 8 foot deep trench without a protective system when the wall caved in and buried him. The employer had not provided task training.,Fatality,Arm
+S0193,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. The employer had not provided task training.,Fatality,Arm
+S0194,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Fatality,Arm
+S0195,Employee #1 was installing insulation boards on a warehouse roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Hospitalized injury,Multiple
+S0196,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Fatality,Leg
+S0197,Employee #1 was working in a 8 foot deep trench without a protective system when the wall caved in and buried him. Emergency services were called.,Fatality,Back
+S0198,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 25 feet to the ground. The employer had not provided task training.,Hospitalized injury,Back
+S0199,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab.,Fatality,Back
+S0200,Employee #1 was installing metal sheeting on a school roof when he lost his footing and fell approximately 15 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Hospitalized injury,Arm
+S0201,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. He was transported to a local hospital.",Hospitalized injury,Head
+S0202,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Hospitalized injury,Hand
+S0203,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Fatality,Multiple
+S0204,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. He was transported to a local hospital.,Hospitalized injury,Arm
+S0205,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Non Hospitalized injury,Hand
+S0206,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Hospitalized injury,Hand
+S0207,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 25 feet to the ground. He was transported to a local hospital.,Hospitalized injury,Head
+S0208,Employee #1 was installing metal sheeting on a two-story house roof when he lost his footing and fell approximately 30 feet to the ground. He was not wearing a harness.,Hospitalized injury,Hand
+S0209,Employee #1 was dismantling a scaffold at a warehouse when a plank gave way and he fell 25 feet to the ground. Emergency services were called.,Fatality,Back
+S0210,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 25 feet to the ground. Emergency services were called.,Hospitalized injury,Multiple
+S0211,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. He was transported to a local hospital.,Fatality,Hand
+S0212,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 30 feet to the ground.,Hospitalized injury,Head
+S0213,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. He was transported to a local hospital.,Hospitalized injury,Back
+S0214,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. He was transported to a local hospital.,Non Hospitalized injury,Head
+S0215,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Fatality,Hand
+S0216,Employee #1 was working in a 6 foot deep trench without a protective system when the wall caved in and buried him. He was transported to a local hospital.,Fatality,Multiple
+S0217,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Fatality,Hand
+S0218,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 12 feet to the ground.,Hospitalized injury,Arm
+S0219,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. Emergency services were called.,Non Hospitalized injury,Head
+S0220,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred.,Hospitalized injury,Leg
+S0221,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Hospitalized injury,Hand
+S0222,Employee #1 was installing metal sheeting on a school roof when he lost his footing and fell approximately 20 feet to the ground. He was not wearing a harness.,Fatality,Leg
+S0223,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Fatality,Back
+S0224,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 30 feet to the ground. The employer had not provided task training.,Non Hospitalized injury,Multiple
+S0225,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab.,Fatality,Hand
+S0226,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. Emergency services were called.,Non Hospitalized injury,Multiple
+S0227,Employee #1 was installing shingles on a office building roof when he lost his footing and fell approximately 20 feet to the ground. He was not wearing a harness. He was transported to a local hospital.,Fatality,Multiple
+S0228,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. Emergency services were called.,Fatality,Head
+S0229,Employee #1 was working in a 8 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Back
+S0230,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Hospitalized injury,Back
+S0231,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. He was transported to a local hospital.,Fatality,Multiple
+S0232,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Non Hospitalized injury,Multiple
+S0233,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Fatality,Head
+S0234,Employee #1 was climbing an extension ladder to paint the exterior of a school when the ladder slipped and he fell 30 feet to the ground.,Non Hospitalized injury,Head
+S0235,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. He was transported to a local hospital.,Hospitalized injury,Hand
+S0236,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Hospitalized injury,Back
+S0237,Employee #1 was working in a 5 foot deep trench without a protective system when the wall caved in and buried him. He was transported to a local hospital.,Fatality,Multiple
+S0238,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Hospitalized injury,Arm
+S0239,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. The employer had not provided task training.,Non Hospitalized injury,Arm
+S0240,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Hospitalized injury,Back
+S0241,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 8 feet to the ground. Emergency services were called.,Hospitalized injury,Head
+S0242,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Fatality,Hand
+S0243,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. Emergency services were called.,Hospitalized injury,Multiple
+S0244,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Fatality,Arm
+S0245,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Hospitalized injury,Leg
+S0246,Employee #1 was operating a dump truck with raised bed near an overhead power line when the boom contacted the energized line. He was electrocuted.,Hospitalized injury,Head
+S0247,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. Emergency services were called.,Fatality,Arm
+S0248,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. Emergency services were called.",Non Hospitalized injury,Head
+S0249,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. He was transported to a local hospital.,Non Hospitalized injury,Multiple
+S0250,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. Emergency services were called.,Hospitalized injury,Back
+S0251,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0252,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. The employer had not provided task training.,Fatality,Head
+S0253,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Non Hospitalized injury,Leg
+S0254,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 30 feet to the ground. The employer had not provided task training.,Fatality,Multiple
+S0255,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Hospitalized injury,Leg
+S0256,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 25 feet to the ground.,Hospitalized injury,Head
+S0257,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. Emergency services were called.,Fatality,Head
+S0258,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Hospitalized injury,Head
+S0259,Employee #1 was installing metal sheeting on a two-story house roof when he lost his footing and fell approximately 12 feet to the ground. He was not wearing a harness. Emergency services were called.,Hospitalized injury,Head
+S0260,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred.,Hospitalized injury,Multiple
+S0261,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. Emergency services were called.,Hospitalized injury,Back
+S0262,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back.,Non Hospitalized injury,Multiple
+S0263,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 30 feet to the ground.,Hospitalized injury,Arm
+S0264,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Non Hospitalized injury,Hand
+S0265,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Fatality,Back
+S0266,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 10 feet to the ground. Emergency services were called.,Fatality,Leg
+S0267,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. The employer had not provided task training.,Non Hospitalized injury,Multiple
+S0268,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. He was transported to a local hospital.,Fatality,Leg
+S0269,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. Emergency services were called.,Fatality,Multiple
+S0270,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Fatality,Back
+S0271,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Hospitalized injury,Multiple
+S0272,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Hospitalized injury,Arm
+S0273,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Fatality,Multiple
+S0274,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Fatality,Arm
+S0275,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Fatality,Head
+S0276,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Hospitalized injury,Head
+S0277,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. Emergency services were called.,Hospitalized injury,Multiple
+S0278,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Hospitalized injury,Hand
+S0279,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Fatality,Multiple
+S0280,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Hospitalized injury,Hand
+S0281,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back.,Non Hospitalized injury,Head
+S0282,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. Emergency services were called.,Hospitalized injury,Leg
+S0283,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Fatality,Leg
+S0284,Employee #1 was installing metal sheeting on a warehouse roof when he lost his footing and fell approximately 12 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Non Hospitalized injury,Arm
+S0285,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. He was transported to a local hospital.",Non Hospitalized injury,Arm
+S0286,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back.,Non Hospitalized injury,Leg
+S0287,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Hospitalized injury,Hand
+S0288,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 12 feet to the ground. The employer had not provided task training.,Hospitalized injury,Head
+S0289,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. Emergency services were called.,Hospitalized injury,Multiple
+S0290,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. He was transported to a local hospital.,Fatality,Hand
+S0291,Employee #1 was climbing an extension ladder to paint the exterior of a office building when the ladder slipped and he fell 8 feet to the ground. He was transported to a local hospital.,Non Hospitalized injury,Leg
+S0292,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted. Emergency services were called.,Fatality,Multiple
+S0293,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. He was transported to a local hospital.,Fatality,Multiple
+S0294,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted.,Fatality,Head
+S0295,Employee #1 was installing insulation boards on a school roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Fatality,Head
+S0296,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Fatality,Multiple
+S0297,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes.,Fatality,Back
+S0298,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Fatality,Leg
+S0299,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades.,Hospitalized injury,Multiple
+S0300,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Hospitalized injury,Back
+S0301,Employee #1 was dismantling a scaffold at a two-story house when a plank gave way and he fell 12 feet to the ground. He was transported to a local hospital.,Non Hospitalized injury,Arm
+S0302,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. The employer had not provided task training.,Fatality,Head
+S0303,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted. Emergency services were called.,Fatality,Arm
+S0304,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Hospitalized injury,Back
+S0305,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Fatality,Back
+S0306,Employee #1 was working in a 10 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Multiple
+S0307,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him.,Hospitalized injury,Hand
+S0308,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Hospitalized injury,Back
+S0309,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0310,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Hospitalized injury,Back
+S0311,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. The employer had not provided task training.,Fatality,Hand
+S0312,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Hospitalized injury,Leg
+S0313,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Fatality,Hand
+S0314,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. Emergency services were called.,Hospitalized injury,Arm
+S0315,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Fatality,Arm
+S0316,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Hospitalized injury,Hand
+S0317,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0318,Employee #1 was climbing an extension ladder to paint the exterior of a warehouse when the ladder slipped and he fell 8 feet to the ground. The employer had not provided task training.,Hospitalized injury,Head
+S0319,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Non Hospitalized injury,Arm
+S0320,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. He was transported to a local hospital.",Non Hospitalized injury,Back
+S0321,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. The employer had not provided task training.",Hospitalized injury,Back
+S0322,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. The employer had not provided task training.,Fatality,Head
+S0323,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him.,Fatality,Back
+S0324,Employee #1 was installing insulation boards on a office building roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Fatality,Hand
+S0325,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Hospitalized injury,Back
+S0326,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. He was transported to a local hospital.,Hospitalized injury,Head
+S0327,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Fatality,Hand
+S0328,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades.,Hospitalized injury,Arm
+S0329,Employee #1 was working in a 10 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Hand
+S0330,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him.,Fatality,Multiple
+S0331,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. The employer had not provided task training.,Hospitalized injury,Head
+S0332,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. The employer had not provided task training.,Fatality,Hand
+S0333,Employee #1 was working in a 8 foot deep trench without a protective system when the wall caved in and buried him.,Fatality,Arm
+S0334,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. The employer had not provided task training.,Fatality,Head
+S0335,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted.,Fatality,Back
+S0336,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. Emergency services were called.,Hospitalized injury,Hand
+S0337,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. Emergency services were called.,Fatality,Arm
+S0338,Employee #1 was installing metal sheeting on a office building roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness. He was transported to a local hospital.,Hospitalized injury,Leg
+S0339,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Head
+S0340,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. He was transported to a local hospital.,Non Hospitalized injury,Multiple
+S0341,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. He was transported to a local hospital.,Non Hospitalized injury,Arm
+S0342,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Hospitalized injury,Multiple
+S0343,Employee #1 was installing metal sheeting on a two-story house roof when he lost his footing and fell approximately 25 feet to the ground. He was not wearing a harness. He was transported to a local hospital.,Fatality,Multiple
+S0344,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred.,Hospitalized injury,Head
+S0345,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. Emergency services were called.,Hospitalized injury,Arm
+S0346,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted.,Fatality,Multiple
+S0347,Employee #1 was operating a backhoe near an overhead power line when the boom contacted the energized line. He was electrocuted.,Fatality,Multiple
+S0348,Employee #1 was operating a dump truck with raised bed near an overhead power line when the boom contacted the energized line. He was electrocuted. Emergency services were called.,Hospitalized injury,Back
+S0349,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab.,Fatality,Arm
+S0350,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 15 feet to the ground. Emergency services were called.,Hospitalized injury,Head
+S0351,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. The employer had not provided task training.,Hospitalized injury,Arm
+S0352,Employee #1 was installing shingles on a warehouse roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness.,Fatality,Multiple
+S0353,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. He was transported to a local hospital.,Non Hospitalized injury,Hand
+S0354,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0355,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. The employer had not provided task training.,Hospitalized injury,Multiple
+S0356,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Non Hospitalized injury,Head
+S0357,Employee #1 was installing shingles on a two-story house roof when he lost his footing and fell approximately 15 feet to the ground. He was not wearing a harness. He was transported to a local hospital.,Hospitalized injury,Head
+S0358,Employee #1 was dismantling a scaffold at a office building when a plank gave way and he fell 30 feet to the ground.,Hospitalized injury,Multiple
+S0359,Employee #1 was dismantling a scaffold at a school when a plank gave way and he fell 20 feet to the ground. Emergency services were called.,Hospitalized injury,Head
+S0360,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him.,Fatality,Arm
+S0361,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Leg
+S0362,Employee #1 was climbing an extension ladder to paint the exterior of a two-story house when the ladder slipped and he fell 25 feet to the ground. The employer had not provided task training.,Hospitalized injury,Head
+S0363,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. Emergency services were called.,Hospitalized injury,Hand
+S0364,Employee #1 was operating a crane near an overhead power line when the boom contacted the energized line. He was electrocuted. He was transported to a local hospital.,Fatality,Arm
+S0365,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Fatality,Arm
+S0366,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Head
+S0367,Employee #1 was lifting a bag of cement when he felt a sharp pain in his lower back. Emergency services were called.,Non Hospitalized injury,Back
+S0368,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. He was transported to a local hospital.,Non Hospitalized injury,Multiple
+S0369,Employee #1 was dismantling a scaffold at a two-story house when a plank gave way and he fell 12 feet to the ground.,Hospitalized injury,Hand
+S0370,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. Emergency services were called.",Hospitalized injury,Arm
+S0371,Employee #1 was installing metal sheeting on a school roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness. Emergency services were called.,Fatality,Leg
+S0372,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. Emergency services were called.,Fatality,Head
+S0373,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. Emergency services were called.,Fatality,Arm
+S0374,Employee #1 was installing insulation boards on a school roof when he lost his footing and fell approximately 8 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Hospitalized injury,Head
+S0375,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. He was transported to a local hospital.,Fatality,Multiple
+S0376,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. He was transported to a local hospital.,Hospitalized injury,Multiple
+S0377,Employee #1 was standing between a backhoe and a wall when the machine moved and crushed him. Emergency services were called.,Fatality,Back
+S0378,Employee #1 was removing formwork props when the freshly poured concrete slab collapsed on him. The employer had not provided task training.,Hospitalized injury,Multiple
+S0379,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock.,Hospitalized injury,Hand
+S0380,Employee #1 was clearing a jam in a concrete mixer when the drum started and his arm was caught between the blades. The employer had not provided task training.,Hospitalized injury,Head
+S0381,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab.,Hospitalized injury,Head
+S0382,Employee #1 was installing insulation boards on a two-story house roof when he lost his footing and fell approximately 8 feet to the ground. He was not wearing a harness. Emergency services were called.,Fatality,Multiple
+S0383,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. He was transported to a local hospital.,Hospitalized injury,Hand
+S0384,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Hospitalized injury,Arm
+S0385,Employee #1 was installing metal sheeting on a warehouse roof when he lost his footing and fell approximately 8 feet to the ground. He was not wearing a harness. The employer had not provided task training.,Fatality,Multiple
+S0386,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. He was transported to a local hospital.,Fatality,Arm
+S0387,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist.",Non Hospitalized injury,Arm
+S0388,Employee #1 was driving a dump truck on a haul road when it overturned and he was thrown from the cab. The employer had not provided task training.,Fatality,Arm
+S0389,Employee #1 was installing shingles on a two-story house roof when he lost his footing and fell approximately 10 feet to the ground. He was not wearing a harness. Emergency services were called.,Hospitalized injury,Back
+S0390,Employee #1 was cutting a steel pipe with a torch when sparks ignited flammable vapors and an explosion occurred. The employer had not provided task training.,Hospitalized injury,Head
+S0391,Employee #1 was pulling wire through conduit in a panel that had not been de-energized and received an electric shock. He was transported to a local hospital.,Hospitalized injury,Leg
+S0392,Employee #1 entered a manhole to inspect a sewer line and was overcome by toxic fumes. The employer had not provided task training.,Hospitalized injury,Head
+S0393,Employee #1 was guiding a load lifted by a crane when the load swung and struck him in the head.,Hospitalized injury,Hand
+S0394,Employee #1 was installing metal sheeting on a school roof when he lost his footing and fell approximately 8 feet to the ground. He was not wearing a harness.,Non Hospitalized injury,Multiple
+S0395,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist. He was transported to a local hospital.",Non Hospitalized injury,Leg
+S0396,Employee #1 was dismantling a scaffold at a two-story house when a plank gave way and he fell 30 feet to the ground. The employer had not provided task training.,Hospitalized injury,Head
+S0397,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck.,Hospitalized injury,Arm
+S0398,Employee #1 was a flagger at a highway paving site when he was struck by a reversing dump truck. The employer had not provided task training.,Fatality,Hand
+S0399,"Employee #1 slipped on wet mud while carrying lumber and fell, fracturing his wrist.",Hospitalized injury,Back

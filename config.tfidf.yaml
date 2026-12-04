@@ -1,0 +1,26 @@
+# Explicit TF-IDF-only mode for constrained machines. This is not dense/hybrid verification.
+raw_csv: data/raw/osha_2015_2017.csv
+work_dir: work_tfidf
+labels_dir: labels
+results_dir: results_tfidf
+queries_file: queries/queries.csv
+seed: 42
+test_size: 150
+second_size: 50
+test_ids_file: null
+columns:
+  id: summary_nr
+  narrative: Abstract Text
+  degree: Degree of Injury
+  coded_extra: [Event type, Construction End Use, Nature of Injury, Environmental Factor, Human Factor]
+severe_values: [Fatal]
+llm: {backend: ollama, model: qwen2.5:7b-instruct, host: http://localhost:11434, retries: 2, timeout_seconds: 300, num_ctx: 4096}
+retrieval:
+  backend: tfidf
+  judgements_file: query_judgements_tfidf.csv
+  model: none
+  k: 3
+  min_score: null
+  threshold_calibrated: false
+  rrf_k: 60
+  near_duplicate_threshold: 0.94

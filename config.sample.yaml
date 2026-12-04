@@ -1,0 +1,14 @@
+# Synthetic plumbing tests only. Never use this file to produce Case 5 results.
+raw_csv: data/sample/sample_osha.csv
+work_dir: work_sample
+labels_dir: labels_sample
+results_dir: results_sample
+queries_file: queries/queries.csv
+seed: 42
+test_size: 150
+second_size: 50
+test_ids_file: null
+columns: {id: summary_nr, narrative: Abstract Text, degree: Degree of Injury, coded_extra: [Part of Body]}
+severe_values: null
+llm: {backend: mock, model: none, host: "http://localhost:11434", retries: 0}
+retrieval: {backend: tfidf, model: none, k: 3, min_score: null, threshold_calibrated: false, near_duplicate_threshold: 0.94, rrf_k: 60}

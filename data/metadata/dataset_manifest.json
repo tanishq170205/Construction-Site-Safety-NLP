@@ -1,0 +1,259 @@
+{
+  "source": "https://www.kaggle.com/datasets/ruqaiyaship/osha-accident-and-injury-data-1517",
+  "dataset_slug": "ruqaiyaship/osha-accident-and-injury-data-1517",
+  "retrieved_at_utc": "2026-12-03T08:55:30.854179+00:00",
+  "file": "osha_2015_2017.csv",
+  "sha256_csv": "e09a2b4106e024a6dd909eba76f03fa444005e753792ce3bc659d53d617d7a23",
+  "sha256_download_archive": null,
+  "source_rows": 4847,
+  "unique_record_ids": 4844,
+  "repeated_id_groups": 2,
+  "date_min": "2015-07-01",
+  "date_max": "2017-08-10",
+  "columns": [
+    {
+      "name": "summary_nr",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 4844
+    },
+    {
+      "name": "Event Date",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 671
+    },
+    {
+      "name": "Abstract Text",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 4829
+    },
+    {
+      "name": "Event Description",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 4320
+    },
+    {
+      "name": "Event Keywords",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 4427
+    },
+    {
+      "name": "con_end",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 18
+    },
+    {
+      "name": "Construction End Use",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 18
+    },
+    {
+      "name": "build_stor",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 25
+    },
+    {
+      "name": "Building Stories",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 25
+    },
+    {
+      "name": "proj_cost",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 8
+    },
+    {
+      "name": "Project Cost",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 8
+    },
+    {
+      "name": "proj_type",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 6
+    },
+    {
+      "name": "Project Type",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 6
+    },
+    {
+      "name": "Degree of Injury",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 2
+    },
+    {
+      "name": "nature_of_inj",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 20
+    },
+    {
+      "name": "Nature of Injury",
+      "dtype": "str",
+      "missing": 2,
+      "unique_non_null": 19
+    },
+    {
+      "name": "part_of_body",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 32
+    },
+    {
+      "name": "Part of Body",
+      "dtype": "str",
+      "missing": 2,
+      "unique_non_null": 29
+    },
+    {
+      "name": "event_type",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 15
+    },
+    {
+      "name": "Event type",
+      "dtype": "str",
+      "missing": 2,
+      "unique_non_null": 14
+    },
+    {
+      "name": "evn_factor",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 18
+    },
+    {
+      "name": "Environmental Factor",
+      "dtype": "str",
+      "missing": 7,
+      "unique_non_null": 17
+    },
+    {
+      "name": "hum_factor",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 19
+    },
+    {
+      "name": "Human Factor",
+      "dtype": "str",
+      "missing": 7,
+      "unique_non_null": 18
+    },
+    {
+      "name": "task_assigned",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 2
+    },
+    {
+      "name": "Task Assigned",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 2
+    },
+    {
+      "name": "hazsub",
+      "dtype": "str",
+      "missing": 0,
+      "unique_non_null": 31
+    },
+    {
+      "name": "fat_cause",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 30
+    },
+    {
+      "name": "fall_ht",
+      "dtype": "int64",
+      "missing": 0,
+      "unique_non_null": 1
+    }
+  ],
+  "severity_values": {
+    "Fatal": 2964,
+    "Nonfatal": 1883
+  },
+  "code_dictionaries": {
+    "event_type": {
+      "2": "Caught in or between",
+      "14": "Other",
+      "5": "Fall (from elevation)",
+      "1": "Struck-by",
+      "12": "Card-vascular/resp. fail.",
+      "13": "Shock",
+      "6": "Struck against",
+      "8": "Inhalation",
+      "4": "Fall (same level)",
+      "10": "Absorption",
+      "7": "Rubbed/abraded",
+      "3": "Bite/sting/scratch",
+      "11": "Rep. Motion/pressure",
+      "9": "Ingestion",
+      "0": ""
+    },
+    "construction_end_use": {
+      "0": " ",
+      "H": "Other building",
+      "C": "Commercial building",
+      "G": "Sewer/water treatment plant",
+      "B": "Multi-family dwelling",
+      "I": "Highway, road, street",
+      "M": "Pipeline",
+      "A": "Single family or duplex dwelling",
+      "D": "Manufacturing plant",
+      "O": "Power line, transmission line",
+      "Q": "Contractor's yard/facility",
+      "F": "Power plant",
+      "P": "Other heavy construction",
+      "J": "Bridge",
+      "K": "Tower, tank, storage ,elevator",
+      "L": "Shoreline development, dam, reservoir",
+      "N": "Excavation, landfill",
+      "E": "Refinery"
+    },
+    "nature_of_injury": {
+      "1": "Amputation, Crushing",
+      "9": "Dislocation",
+      "5": "Fire Burn",
+      "21": "Serious Fall/Strike",
+      "3": "Bruising, Contusion",
+      "12": "Fracture, Broken Bones",
+      "6": "Head Trauma",
+      "15": "Heat Exhaustion",
+      "7": "Laceration",
+      "10": "Electrocution",
+      "2": "Asphyxiation, Drowning",
+      "4": "Chemical Burn",
+      "18": "Puncture",
+      "20": "Fall/strike",
+      "11": "Eye injury",
+      "0": "",
+      "13": "Freezer burn",
+      "17": "Poison",
+      "22": "Fall from Elevation",
+      "16": "Illness"
+    }
+  },
+  "notes": [
+    "The file has injury-report narrative rows; repeated summary_nr rows are joined as fragments into one accident-level record.",
+    "Degree of Injury contains Fatal and Nonfatal only; hospitalisation among nonfatal cases is not coded.",
+    "The Kaggle listing reports an unknown license; retain attribution and verify reuse terms before redistribution."
+  ]
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local source data and credentials must stay outside version control
+/data/raw/*
+!/data/raw/.gitkeep
+/data/download/*
+
+# Generated indexes, caches and test-run outputs
+work/
+!work/.gitkeep
+work_tfidf/
+work_sample/
+labels_sample/
+results_sample/
+results_tfidf/
+.chart-data-*/
+.presentation-build/
+node_modules/
+
+# Export archive is provided separately when requested
+rodic-site-safety-final.zip

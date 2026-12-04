@@ -1,0 +1,33 @@
+# ---- Real run (Kaggle OSHA data) ----
+raw_csv: data/raw/osha_2015_2017.csv
+work_dir: work
+labels_dir: labels
+results_dir: results
+queries_file: queries/queries.csv
+seed: 42
+test_size: 150                  # hand-labelled test set
+second_size: 50                 # records a second person labels
+test_ids_file: null             # if the panel gives you a list of IDs, put the path here (one ID per line)
+
+# Column mapping. null = auto-detect. Run `python -m src.cli inspect` to see the real columns.
+columns:
+  id: summary_nr
+  narrative: Abstract Text
+  degree: Degree of Injury
+  coded_extra: [Event type, Construction End Use, Nature of Injury, Environmental Factor, Human Factor]
+severe_values: [Fatal]
+
+llm:
+  backend: ollama               # ollama | mock (mock = keyword rules, for tests only)
+  model: qwen2.5:7b-instruct    # any open-weight model you have pulled into Ollama
+  host: http://localhost:11434
+retrieval:
+  backend: hybrid               # hybrid (dense + TF-IDF) | dense | tfidf
+  judgements_file: query_judgements.csv
+  model: BAAI/bge-small-en-v1.5
+  k: 3
+  min_score: null
+  threshold_calibrated: false
+  rrf_k: 60
+  near_duplicate_threshold: 0.94
+  require_human_threshold_calibration: true
