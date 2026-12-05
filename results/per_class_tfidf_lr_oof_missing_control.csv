@@ -1,0 +1,10 @@
+method,field,label,support,predicted_support,precision,recall,f1,rare_support_lt_5
+tfidf_lr_oof,missing_control,access_equipment_inspection,5,2,1.0,0.4,0.5714285714285715,False
+tfidf_lr_oof,missing_control,electrical_isolation,2,0,0.0,0.0,0.0,True
+tfidf_lr_oof,missing_control,exclusion_zone_spotter,2,0,0.0,0.0,0.0,True
+tfidf_lr_oof,missing_control,fall_protection,6,2,0.0,0.0,0.0,False
+tfidf_lr_oof,missing_control,lifting_rigging_practice,1,0,0.0,0.0,0.0,True
+tfidf_lr_oof,missing_control,machine_guarding_lockout,3,1,1.0,0.3333333333333333,0.5,True
+tfidf_lr_oof,missing_control,none_unclear,124,143,0.8461538461538461,0.9758064516129032,0.9063670411985019,False
+tfidf_lr_oof,missing_control,shoring_bracing,4,2,0.5,0.25,0.3333333333333333,True
+tfidf_lr_oof,missing_control,traffic_vehicle_control,3,0,0.0,0.0,0.0,True

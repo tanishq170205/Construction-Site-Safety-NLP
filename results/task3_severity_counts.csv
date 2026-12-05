@@ -1,0 +1,3 @@
+degree,records,share,known_severe_outcome
+Fatal,2961,0.611271676300578,True
+Nonfatal,1883,0.38872832369942195,False

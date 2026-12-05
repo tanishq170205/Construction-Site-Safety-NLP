@@ -1,0 +1,11 @@
+{
+  "dataset_unique_accident_ids": 4844,
+  "fatal_records": 2961,
+  "nonfatal_records": 1883,
+  "fatal_share": 0.611271676300578,
+  "hospitalisation_separately_coded": false,
+  "hospitalisation_or_fatality_rate_available": false,
+  "activity_cause_analysis_status": "pending: requires complete structured cause and activity extraction; Ollama preflight was unavailable",
+  "human_label_comparison_status": "complete: 150 primary labels and 50 independent overlap labels; see results/agreement.md and results/comparison.md",
+  "interpretation": "Only Fatal is a known severe outcome in this source. Nonfatal does not establish hospitalisation, and these selected-report shares are not exposure-based task risk."
+}

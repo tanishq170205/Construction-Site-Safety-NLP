@@ -1,0 +1,5 @@
+method,implemented,comparison_status,reason
+Ollama Qwen 2.5 7B,True,pending,50-record Colab preflight completed; 42 rows had invalid extraction fields. Full run and comparison pending.
+Keyword/rule baseline,True,complete,Evaluated against 150 confirmed human-labelled records; see results/comparison.csv.
+TF-IDF + Logistic Regression,True,complete,Leakage-aware out-of-fold evaluation completed against 150 confirmed human-labelled records; see results/comparison.csv.
+

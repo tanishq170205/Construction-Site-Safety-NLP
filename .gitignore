@@ -24,3 +24,11 @@ node_modules/
 rodic-site-safety-final.zip
 
 /output/pptx/Case5_Presentation_Tanishq_Sharma.pptx
+
+# Local-only source copy, annotation backups, and generated presentation previews
+/osha_2015_2017.csv
+/labels_backup/
+/output/.presentation-build/
+/output/pptx/rendered/
+/output/pptx/contact-sheet.png
+*.inspect.ndjson

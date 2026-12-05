@@ -1,0 +1,10 @@
+gold\predicted,access_equipment_inspection,electrical_isolation,exclusion_zone_spotter,fall_protection,lifting_rigging_practice,machine_guarding_lockout,none_unclear,shoring_bracing,traffic_vehicle_control
+access_equipment_inspection,2,0,0,0,0,0,3,0,0
+electrical_isolation,0,0,0,0,0,0,2,0,0
+exclusion_zone_spotter,0,0,0,0,0,0,2,0,0
+fall_protection,0,0,0,0,0,0,6,0,0
+lifting_rigging_practice,0,0,0,0,0,0,1,0,0
+machine_guarding_lockout,0,0,0,0,0,1,2,0,0
+none_unclear,0,0,0,2,0,0,121,1,0
+shoring_bracing,0,0,0,0,0,0,3,1,0
+traffic_vehicle_control,0,0,0,0,0,0,3,0,0

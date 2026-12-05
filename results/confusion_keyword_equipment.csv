@@ -1,0 +1,12 @@
+gold\predicted,aerial_lift_platform,crane_hoist,excavator_loader,forklift,hand_tool,ladder,none_unclear,power_tool,powerline_electrical,scaffold,truck_vehicle
+aerial_lift_platform,1,0,0,0,0,0,0,0,0,0,2
+crane_hoist,0,4,0,0,0,0,0,0,0,0,2
+excavator_loader,0,0,3,0,0,0,1,0,1,0,0
+forklift,0,0,0,5,0,0,1,0,0,0,3
+hand_tool,0,0,1,0,0,0,3,0,0,0,1
+ladder,0,0,0,0,0,7,0,0,0,0,0
+none_unclear,0,0,1,0,0,0,54,0,3,0,16
+power_tool,0,0,0,0,0,0,2,6,1,1,0
+powerline_electrical,0,0,0,0,0,0,2,0,3,0,1
+scaffold,0,0,0,0,0,0,0,0,0,2,0
+truck_vehicle,0,0,0,0,0,0,3,0,0,0,20

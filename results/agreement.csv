@@ -1,0 +1,5 @@
+field,n,raw_agreement,cohen_kappa,annotator1_classes,annotator2_classes
+cause,50,0.96,0.9524940617577197,10,10
+activity,50,0.8,0.7467071935157041,10,10
+equipment,50,0.9,0.8608017817371938,10,9
+missing_control,50,0.88,0.6904024767801857,7,8

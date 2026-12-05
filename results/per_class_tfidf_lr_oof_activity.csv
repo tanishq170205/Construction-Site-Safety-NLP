@@ -1,0 +1,17 @@
+method,field,label,support,predicted_support,precision,recall,f1,rare_support_lt_5
+tfidf_lr_oof,activity,carpentry_framing,4,4,0.0,0.0,0.0,True
+tfidf_lr_oof,activity,concrete_formwork_masonry,5,8,0.25,0.4,0.3076923076923077,False
+tfidf_lr_oof,activity,crane_lifting_rigging,2,2,0.0,0.0,0.0,True
+tfidf_lr_oof,activity,demolition,3,3,0.0,0.0,0.0,True
+tfidf_lr_oof,activity,electrical_work,9,5,0.4,0.2222222222222222,0.2857142857142857,False
+tfidf_lr_oof,activity,equipment_operation,31,39,0.5384615384615384,0.6774193548387096,0.6,False
+tfidf_lr_oof,activity,excavation_trenching,5,5,0.8,0.8,0.8000000000000002,False
+tfidf_lr_oof,activity,finishing_painting_drywall,5,1,0.0,0.0,0.0,False
+tfidf_lr_oof,activity,material_handling_loading,18,17,0.29411764705882354,0.2777777777777778,0.28571428571428575,False
+tfidf_lr_oof,activity,other_unclear,42,34,0.6470588235294118,0.5238095238095238,0.5789473684210527,False
+tfidf_lr_oof,activity,pipework_plumbing,2,1,0.0,0.0,0.0,True
+tfidf_lr_oof,activity,roadwork_paving_traffic,4,4,0.5,0.5,0.5,True
+tfidf_lr_oof,activity,roofing,12,21,0.5238095238095238,0.9166666666666666,0.6666666666666667,False
+tfidf_lr_oof,activity,scaffolding,1,0,0.0,0.0,0.0,True
+tfidf_lr_oof,activity,steel_erection,4,3,0.0,0.0,0.0,True
+tfidf_lr_oof,activity,welding_hot_work,3,3,0.0,0.0,0.0,True

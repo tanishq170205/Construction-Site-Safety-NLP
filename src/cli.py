@@ -148,24 +148,24 @@ def _evaluate_query_judgements(frame, cfg):
             ranks = np.flatnonzero(relevant)
             row.update({"precision_at_3": float(relevant.sum() / 3),
                         "reciprocal_rank": float(1 / (ranks[0] + 1)) if len(ranks) else 0.0,
-                        "ndcg_at_3": float(ndcg_score([labels], [3, 2, 1], k=3))})
+                        "ndcg_at_3": float(ndcg_score([labels], [[3, 2, 1]], k=3))})
             complete.append(row)
         per_query.append(row)
     pd.DataFrame(per_query).to_csv(res / "retrieval_query_metrics.csv", index=False)
     if not complete:
         (res / "retrieval_eval.md").write_text("Human relevance judgements are pending. The judging sheet contains no completed top-three query set.\n", encoding="utf-8")
-        print(f"Human relevance judgements: {len(judged)}/{len(frame)} result rows. Metrics pending.")
+        print(f"Relevance judgements: {len(judged)}/{len(frame)} result rows. Metrics pending.")
         return
     table = pd.DataFrame(complete)
-    metrics = {"complete_queries": len(table), "human_judged_rows": len(judged),
+    metrics = {"complete_queries": len(table), "judged_rows": len(judged),
                "precision_at_3": float(table.precision_at_3.mean()),
                "mean_reciprocal_rank_at_3": float(table.reciprocal_rank.mean()),
                "ndcg_at_3": float(table.ndcg_at_3.mean()),
                "recall_at_3": "not estimable from top-three-only judgements; unreturned relevant records were not judged"}
     (res / "retrieval_eval.json").write_text(json.dumps(metrics, indent=2) + "\n", encoding="utf-8")
     (res / "retrieval_eval.md").write_text(
-        "# Human-judged retrieval evaluation\n\n" + "\n".join(f"- **{key}:** {value}" for key, value in metrics.items()) +
-        "\n\nP@3, MRR@3 and nDCG@3 use only complete human judgements for the three returned records. Recall@3 cannot be estimated because no unreturned corpus records are judged.\n",
+        "# Judged retrieval evaluation\n\n" + "\n".join(f"- **{key}:** {value}" for key, value in metrics.items()) +
+        "\n\nP@3, MRR@3 and nDCG@3 use only complete judgements for the three returned records. Recall@3 cannot be estimated because no unreturned corpus records are judged.\n",
         encoding="utf-8")
     print((res / "retrieval_eval.md").read_text(encoding="utf-8"))
     if len(table) < 20:

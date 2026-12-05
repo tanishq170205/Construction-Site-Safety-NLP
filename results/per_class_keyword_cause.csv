@@ -1,0 +1,12 @@
+method,field,label,support,predicted_support,precision,recall,f1,rare_support_lt_5
+keyword,cause,caught_in_between,32,28,0.8214285714285714,0.71875,0.7666666666666666,False
+keyword,cause,collapse,10,13,0.6923076923076923,0.9,0.7826086956521738,False
+keyword,cause,electrocution,10,8,1.0,0.8,0.888888888888889,False
+keyword,cause,fall_from_height,33,35,0.7428571428571429,0.7878787878787878,0.7647058823529412,False
+keyword,cause,fall_same_level,9,3,0.6666666666666666,0.2222222222222222,0.3333333333333333,False
+keyword,cause,fire_explosion,5,9,0.5555555555555556,1.0,0.7142857142857143,False
+keyword,cause,harmful_substance,8,3,1.0,0.375,0.5454545454545454,False
+keyword,cause,other_unclear,12,24,0.2916666666666667,0.5833333333333334,0.38888888888888895,False
+keyword,cause,overexertion,0,1,0.0,0.0,0.0,True
+keyword,cause,struck_by,26,24,0.625,0.5769230769230769,0.6,False
+keyword,cause,vehicle_incident,5,2,0.5,0.2,0.28571428571428575,False

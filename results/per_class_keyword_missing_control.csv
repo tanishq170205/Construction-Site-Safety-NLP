@@ -1,0 +1,11 @@
+method,field,label,support,predicted_support,precision,recall,f1,rare_support_lt_5
+keyword,missing_control,access_equipment_inspection,5,0,0.0,0.0,0.0,False
+keyword,missing_control,electrical_isolation,2,0,0.0,0.0,0.0,True
+keyword,missing_control,exclusion_zone_spotter,2,0,0.0,0.0,0.0,True
+keyword,missing_control,fall_protection,6,0,0.0,0.0,0.0,False
+keyword,missing_control,housekeeping_walking_surfaces,0,3,0.0,0.0,0.0,True
+keyword,missing_control,lifting_rigging_practice,1,0,0.0,0.0,0.0,True
+keyword,missing_control,machine_guarding_lockout,3,0,0.0,0.0,0.0,True
+keyword,missing_control,none_unclear,124,146,0.8287671232876712,0.9758064516129032,0.8962962962962963,False
+keyword,missing_control,shoring_bracing,4,1,1.0,0.25,0.4,True
+keyword,missing_control,traffic_vehicle_control,3,0,0.0,0.0,0.0,True

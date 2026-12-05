@@ -1,0 +1,17 @@
+method,field,label,support,predicted_support,precision,recall,f1,rare_support_lt_5
+keyword,activity,carpentry_framing,4,4,0.5,0.5,0.5,True
+keyword,activity,concrete_formwork_masonry,5,7,0.2857142857142857,0.4,0.3333333333333333,False
+keyword,activity,crane_lifting_rigging,2,3,0.3333333333333333,0.5,0.4,True
+keyword,activity,demolition,3,0,0.0,0.0,0.0,True
+keyword,activity,electrical_work,9,10,0.7,0.7777777777777778,0.7368421052631577,False
+keyword,activity,equipment_operation,31,21,0.42857142857142855,0.2903225806451613,0.34615384615384615,False
+keyword,activity,excavation_trenching,5,6,0.8333333333333334,1.0,0.9090909090909091,False
+keyword,activity,finishing_painting_drywall,5,3,0.3333333333333333,0.2,0.25,False
+keyword,activity,material_handling_loading,18,7,0.42857142857142855,0.16666666666666666,0.24,False
+keyword,activity,other_unclear,42,48,0.4791666666666667,0.5476190476190477,0.5111111111111111,False
+keyword,activity,pipework_plumbing,2,5,0.4,1.0,0.5714285714285715,True
+keyword,activity,roadwork_paving_traffic,4,2,1.0,0.5,0.6666666666666666,True
+keyword,activity,roofing,12,15,0.8,1.0,0.888888888888889,False
+keyword,activity,scaffolding,1,3,0.3333333333333333,1.0,0.5,True
+keyword,activity,steel_erection,4,7,0.2857142857142857,0.5,0.36363636363636365,True
+keyword,activity,welding_hot_work,3,9,0.2222222222222222,0.6666666666666666,0.3333333333333333,True

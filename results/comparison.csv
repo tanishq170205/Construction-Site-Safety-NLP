@@ -1,0 +1,9 @@
+field,method,n_scored,n_gold,accuracy,macro_f1,gold_class_count,cv_status
+cause,keyword,150,150,0.66,0.5518679001124943,10,
+activity,keyword,150,150,0.49333333333333335,0.47190532055663637,16,
+equipment,keyword,150,150,0.7,0.6320473644003056,11,
+missing_control,keyword,150,150,0.8133333333333334,0.12962962962962962,9,
+cause,tfidf_lr_oof,150,150,0.5266666666666666,0.4359697962855858,10,5-fold stratified out-of-fold; smallest class support=5
+activity,tfidf_lr_oof,150,150,0.46,0.2515459321380374,16,5-fold stratified out-of-fold; smallest class support=1
+equipment,tfidf_lr_oof,150,150,0.5066666666666667,0.29150403920224893,11,2-fold stratified out-of-fold; smallest class support=2
+missing_control,tfidf_lr_oof,150,150,0.8333333333333334,0.25679210510671185,9,5-fold stratified out-of-fold; smallest class support=1
